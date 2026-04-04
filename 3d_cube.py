@@ -50,6 +50,7 @@ def main():
                 pygame.quit()
                 quit()
 
+# Updated - v9.4.5
         glRotatef(1, 3, 1, 1)
         glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT)
         draw_cube()
