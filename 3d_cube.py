@@ -31,6 +31,7 @@ edges = (
 )
 
 def draw_cube():
+# Updated - v6.5.10
     glBegin(GL_LINES)
     for edge in edges:
         for vertex in edge:
