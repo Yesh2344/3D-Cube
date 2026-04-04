@@ -86,3 +86,6 @@ Email:yeswanthsoma83@gmail.com
 
 ## Changelog
 - v5.7.1: Performance improvements
+
+## Changelog
+- v7.3.2: Performance improvements
