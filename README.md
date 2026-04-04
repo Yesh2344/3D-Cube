@@ -92,3 +92,6 @@ Email:yeswanthsoma83@gmail.com
 
 ---
 Last updated: v2.2.3
+
+## Changelog
+- v9.9.4: Performance improvements
