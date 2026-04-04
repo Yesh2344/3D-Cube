@@ -98,3 +98,5 @@ Last updated: v2.2.3
 
 ---
 Last updated: v2.3.7
+
+> Note: Updated in v4.8.8
