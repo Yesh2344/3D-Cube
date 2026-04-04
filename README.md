@@ -80,3 +80,6 @@ Email:yeswanthsoma83@gmail.com
 
 
 @YeswanthSoma All Copyrights Reserved
+
+## Changelog
+- v6.5.0: Performance improvements
