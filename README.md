@@ -95,3 +95,6 @@ Last updated: v2.2.3
 
 ## Changelog
 - v9.9.4: Performance improvements
+
+---
+Last updated: v2.3.7
