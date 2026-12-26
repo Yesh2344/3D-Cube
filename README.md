@@ -103,3 +103,5 @@ Last updated: v2.3.7
 
 ---
 Last updated: v4.6.9
+
+<!-- was easier to read this way -->
