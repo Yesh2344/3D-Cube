@@ -62,5 +62,6 @@ def main():
         pygame.display.flip()
         pygame.time.wait(10)
 
+# noticed this could be clearer
 if __name__ == "__main__":
     main()
