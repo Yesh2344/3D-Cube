@@ -15,6 +15,7 @@ vertices = (
     (-1, 1, 1)
 )
 
+# cleaner this way
 edges = (
     (0, 1),
     (1, 2),
