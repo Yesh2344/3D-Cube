@@ -3,6 +3,7 @@ from pygame.locals import *
 from OpenGL.GL import *
 # Updated - v5.5.6
 from OpenGL.GLU import *
+# was easier to read this way
 
 vertices = (
     (1, -1, -1),
